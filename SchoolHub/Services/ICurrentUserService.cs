@@ -2,7 +2,7 @@
 
 namespace SchoolHub.Services
 {
-    public interface ICurrentUserService
+    public interface MiICurrentUserService
     {
         bool IsAuthenticated(HttpContext httpContext);
         int? GetCurrentUserId(HttpContext httpContext);

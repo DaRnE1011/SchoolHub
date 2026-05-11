@@ -150,6 +150,8 @@ namespace SchoolHub.Pages
             CurrentUserLogin = user.Login;
             CurrentUserAge = user.Age;
 
+
+
         }
     }
 }
